@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+
+# PyCharm and IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
