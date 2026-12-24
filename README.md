@@ -1,6 +1,6 @@
 # Electricity Consumption Forecasting in Germany
 
-## Project Overview
+## Project Overview 
 
 This project is developed as part of the Advanced Analytics course in the winter semester 2026/27.
 
