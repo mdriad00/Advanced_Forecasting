@@ -1,0 +1,73 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "*": "ask",
+    "read": {
+      "*": "allow",
+      "*.env": "deny",
+      "*.env.*": "deny",
+      "*.envrc": "deny",
+      "secrets": "deny",
+      "secrets/*": "deny",
+      "*/secrets": "deny",
+      "*/secrets/*": "deny",
+      "*.pem": "deny",
+      "*.key": "deny",
+      "*.p12": "deny",
+      "*.pfx": "deny",
+      "*.netrc": "deny",
+      "*.npmrc": "deny",
+      "*credentials*.json": "deny",
+      "*service-account*.json": "deny"
+    },
+    "glob": "allow",
+    "grep": "ask",
+    "edit": {
+      "*": "ask",
+      "*/.agents/skills/*": "deny",
+      "*/.claude/skills/*": "deny"
+    },
+    "skill": {
+      "*": "ask",
+      "openspec": "allow",
+      "openspec-*": "allow"
+    },
+    "external_directory": {
+      "*": "deny",
+      "~/.agents/skills/openspec/*": "allow",
+      "~/.agents/skills/openspec-*/*": "allow",
+      "~/.claude/skills/openspec/*": "allow",
+      "~/.claude/skills/openspec-*/*": "allow"
+    },
+    "bash": {
+      "*": "ask",
+      "git --no-optional-locks -c core.fsmonitor=false status --short --branch": "allow",
+      "git --no-pager diff --no-ext-diff --no-textconv -- README.md requirements.txt main.py openspec/config.yaml opencode.json": "allow",
+      "git --no-pager log -10 --oneline": "allow",
+      "./.venv/bin/python -I -B -S --version": "allow",
+      "./.venv/bin/python -I -B -c \"from importlib.metadata import version; print(version('pytest'))\"": "allow",
+      "PIP_CONFIG_FILE=/dev/null ./.venv/bin/python -I -B -m pip --isolated --disable-pip-version-check --no-cache-dir check": "allow",
+      "git push *": "deny",
+      "git * push *": "deny",
+      "git reset *": "deny",
+      "git clean *": "deny",
+      "git restore *": "deny",
+      "git checkout *": "deny",
+      "git switch *": "deny",
+      "git rebase *": "deny",
+      "git branch -d *": "deny",
+      "git branch -D *": "deny",
+      "git branch --delete *": "deny",
+      "git stash drop *": "deny",
+      "git stash clear *": "deny",
+      "git update-ref *": "deny",
+      "rm *": "deny",
+      "rmdir *": "deny",
+      "unlink *": "deny",
+      "shred *": "deny",
+      "dd *": "deny",
+      "diskutil *": "deny",
+      "sudo *": "deny"
+    }
+  }
+}
