@@ -1,0 +1,138 @@
+{
+  "column_quality": {
+    "End date": {
+      "invalid_count": 0,
+      "missing_count": 0,
+      "negative_count": null,
+      "valid_count": 207360,
+      "zero_count": null
+    },
+    "Grid load incl. hydro pumped storage [MWh] Original resolutions": {
+      "invalid_count": 0,
+      "missing_count": 0,
+      "negative_count": 0,
+      "valid_count": 207360,
+      "zero_count": 0
+    },
+    "Hydro pumped storage [MWh] Original resolutions": {
+      "invalid_count": 0,
+      "missing_count": 0,
+      "negative_count": 0,
+      "valid_count": 207360,
+      "zero_count": 766
+    },
+    "Residual load [MWh] Original resolutions": {
+      "invalid_count": 0,
+      "missing_count": 3,
+      "negative_count": 3872,
+      "valid_count": 207357,
+      "zero_count": 1
+    },
+    "Start date": {
+      "invalid_count": 0,
+      "missing_count": 0,
+      "negative_count": null,
+      "valid_count": 207360,
+      "zero_count": null
+    },
+    "grid load [MWh] Original resolutions": {
+      "invalid_count": 0,
+      "missing_count": 0,
+      "negative_count": 0,
+      "valid_count": 207360,
+      "zero_count": 0
+    }
+  },
+  "column_rows_checked": 207360,
+  "component_rows_checked": 207360,
+  "dst_end_difference_count": 12,
+  "duplicate_start_count": 0,
+  "expected": {
+    "end_utc": "2026-11-30T23:00:00Z",
+    "interval_count": 207360,
+    "start_utc": "2020-12-31T23:00:00Z"
+  },
+  "gap_interval_count": 0,
+  "has_errors": false,
+  "input_path": "data/raw/Actual_consumption_202101010000_202612010000_Quarterhour.csv",
+  "issues": [
+    {
+      "code": "dst_end_label_difference",
+      "count": 12,
+      "examples": [
+        {
+          "column": null,
+          "record_number": 8264,
+          "value": null
+        },
+        {
+          "column": null,
+          "record_number": 29096,
+          "value": null
+        },
+        {
+          "column": null,
+          "record_number": 43208,
+          "value": null
+        },
+        {
+          "column": null,
+          "record_number": 64040,
+          "value": null
+        },
+        {
+          "column": null,
+          "record_number": 78152,
+          "value": null
+        }
+      ],
+      "severity": "info"
+    },
+    {
+      "code": "residual_load_missing",
+      "count": 3,
+      "examples": [
+        {
+          "column": "Residual load [MWh] Original resolutions",
+          "record_number": 514,
+          "value": "-"
+        },
+        {
+          "column": "Residual load [MWh] Original resolutions",
+          "record_number": 544,
+          "value": "-"
+        },
+        {
+          "column": "Residual load [MWh] Original resolutions",
+          "record_number": 549,
+          "value": "-"
+        }
+      ],
+      "severity": "warning"
+    }
+  ],
+  "missing_interval_count": 0,
+  "observed_end": "2026-11-30T23:00:00Z",
+  "observed_start": "2020-12-31T23:00:00Z",
+  "off_grid_count": 0,
+  "out_of_order_count": 0,
+  "outside_window_count": 0,
+  "parser_profile": {
+    "id": "smard-actual-consumption-en-quarter-hour",
+    "version": "1"
+  },
+  "resolved_interval_count": 207360,
+  "row_count": 207360,
+  "runtime": {
+    "pandas_version": "3.1.2",
+    "python_implementation": "CPython",
+    "python_version": "3.15.2"
+  },
+  "sha256": "829eafa9039d7d3a2bee84f7b351459a87818f9d90e11971d01ee6c548ee4411",
+  "skipped_checks": {},
+  "timezone": {
+    "source": "tzdata",
+    "version": "2026.6",
+    "zone": "Europe/Berlin"
+  }
+}
